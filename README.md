@@ -1,5 +1,7 @@
 # autopost-failover
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Оркестратор резервного развёртывания для [autopost](https://github.com/davnozdu/autopost).
 
 Когда дома пропадает интернет и домашний сервер (QNAP) перестаёт отвечать, этот
@@ -179,3 +181,13 @@ curl -s -X DELETE -H "Authorization: Bearer $DO_TOKEN" \
 Либо кнопкой Destroy в консоли DigitalOcean. **Перед удалением** убедитесь, что резерв
 успел залить свежую БД в бэкап-репо (в админке резерва: Настройки → «Бэкап БД» →
 «Сделать бэкап сейчас»), иначе посты, сделанные на резерве, потеряются.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
